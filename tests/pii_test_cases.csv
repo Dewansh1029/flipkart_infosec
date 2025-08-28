@@ -1,0 +1,7 @@
+record_id,data_json
+1,"{""name"": ""Bob"", ""email"": """", ""phone"": """", ""pin_code"": """", ""address"": """"}"
+2,"{""name"": ""Bob Smith"", ""email"": ""bob@example.com"", ""phone"": """", ""pin_code"": """", ""address"": """"}"
+3,"{""name"": """", ""email"": ""bob@example.com"", ""phone"": """", ""pin_code"": """", ""address"": """"}"
+4,"{""name"": """", ""email"": """", ""phone"": ""9876543210"", ""pin_code"": """", ""address"": """"}"
+5,"{""name"": """", ""email"": """", ""phone"": """", ""pin_code"": ""560001"", ""address"": """"}"
+6,"{""name"": """", ""email"": ""a@b.com"", ""phone"": """", ""pin_code"": ""560001"", ""address"": ""123 MG Road, City""}"

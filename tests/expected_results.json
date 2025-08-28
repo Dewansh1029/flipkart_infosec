@@ -1,0 +1,41 @@
+[
+  {
+    "row": 1,
+    "is_pii": false,
+    "details": {}
+  },
+  {
+    "row": 2,
+    "is_pii": true,
+    "details": {
+      "name": "Bob Smith",
+      "email": "bob@example.com"
+    }
+  },
+  {
+    "row": 3,
+    "is_pii": false,
+    "details": {}
+  },
+  {
+    "row": 4,
+    "is_pii": true,
+    "details": {
+      "phone": "9876543210"
+    }
+  },
+  {
+    "row": 5,
+    "is_pii": false,
+    "details": {}
+  },
+  {
+    "row": 6,
+    "is_pii": true,
+    "details": {
+      "email": "a@b.com",
+      "pin_code": "560001",
+      "address": "123 MG Road, City"
+    }
+  }
+]

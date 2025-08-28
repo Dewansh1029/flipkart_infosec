@@ -1,7 +1,0 @@
-name,email,phone,pin_code,address
-Bob,,,,
-Bob Smith,bob@example.com,,,
-,bob@example.com,,,
-,,9876543210,,
-,,,560001,
-,a@b.com,,560001,"123 MG Road, City"
